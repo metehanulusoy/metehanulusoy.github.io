@@ -989,7 +989,7 @@ textarea {
 
 .favorite-button[aria-pressed="true"] {
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .favorite-button[aria-pressed="true"] path {
@@ -1821,4 +1821,10 @@ html:not(.js) .contact-form {
   .site-header {
     position: static;
   }
+}
+
+/* Placeholder text uses the muted colour so it stays readable in both themes. */
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
 }
