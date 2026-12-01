@@ -26,6 +26,11 @@ function projectsErrorMessage() {
   return translate(isOpenedFromFile() ? "status.fileProtocol" : "status.projectsError");
 }
 
+/** A retry cannot help when the page was opened from a file, so no button is offered then. */
+function retryUnlessFile(retry) {
+  return isOpenedFromFile() ? undefined : retry;
+}
+
 /** Picks the current language out of a { tr, en } pair. */
 function localize(value) {
   if (value && typeof value === "object") return value[currentLanguage] || value.tr || "";

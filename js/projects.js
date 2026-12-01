@@ -55,7 +55,7 @@ function setUpCuratedProjects() {
     } catch (error) {
       loadState = "error";
       list.replaceChildren();
-      showStatus(status, "error", projectsErrorMessage(), loadProjects);
+      showStatus(status, "error", projectsErrorMessage(), retryUnlessFile(loadProjects));
     }
   }
 
@@ -132,7 +132,7 @@ function setUpCuratedProjects() {
 
   document.addEventListener("languagechange", () => {
     if (loadState === "error") {
-      showStatus(status, "error", projectsErrorMessage(), loadProjects);
+      showStatus(status, "error", projectsErrorMessage(), retryUnlessFile(loadProjects));
     } else if (loadState === "loading") {
       showStatus(status, "loading", translate("status.loadingProjects"));
     } else {
@@ -243,7 +243,18 @@ async function fetchRepos() {
     throw error;
   }
 
-  const data = await response.json();
+  let data;
+  try {
+    data = await response.json();
+  } catch (parseError) {
+    data = null;
+  }
+  if (!Array.isArray(data)) {
+    const error = new Error("GitHub API sent data that is not a repository list");
+    error.kind = "bad-data";
+    throw error;
+  }
+
   const repos = data
     .filter((repo) => !repo.fork && !HIDDEN_REPOS.has(repo.name))
     .map((repo) => ({
@@ -282,6 +293,7 @@ function writeRepoCache(repos) {
 }
 
 function describeRepoError(error) {
+  if (error.kind === "bad-data") return translate("github.badData");
   if (error.status === 403 || error.status === 429) return translate("github.rateLimited");
   if (error.status) return translate("github.httpError", { status: error.status });
   return translate("github.networkError");

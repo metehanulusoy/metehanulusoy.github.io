@@ -102,6 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     try {
       if (isEmpty) {
+        draftNote.hidden = true;
         localStorage.removeItem(DRAFT_KEY);
       } else {
         localStorage.setItem(DRAFT_KEY, JSON.stringify({ ...draft, savedAt: Date.now() }));

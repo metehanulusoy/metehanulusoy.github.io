@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
     } catch (error) {
       loadState = "error";
       list.replaceChildren();
-      showStatus(status, "error", projectsErrorMessage(), loadFeatured);
+      showStatus(status, "error", projectsErrorMessage(), retryUnlessFile(loadFeatured));
     }
   }
 
@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Redraw the cards (or the loading / error message) in the new language.
   document.addEventListener("languagechange", () => {
     if (loadState === "error") {
-      showStatus(status, "error", projectsErrorMessage(), loadFeatured);
+      showStatus(status, "error", projectsErrorMessage(), retryUnlessFile(loadFeatured));
     } else if (loadState === "loading") {
       showStatus(status, "loading", translate("status.loadingProjects"));
     } else {
