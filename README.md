@@ -38,10 +38,10 @@ Kim olduğumu, neler üzerinde çalıştığımı ve yaptığım projeleri tek b
 | HTML | En az 3 ayrı sayfa | [`index.html`](index.html), [`about.html`](about.html), [`projects.html`](projects.html), [`contact.html`](contact.html) (ayrıca `404.html`) |
 | HTML | Tüm sayfalarda ortak gezinme menüsü | [`index.html`, 35. satır](index.html#L35); [`about.html`, 28. satır](about.html#L28); [`projects.html`, 31. satır](projects.html#L31); [`contact.html`, 29. satır](contact.html#L29) |
 | HTML | Anlamsal etiketler: `header`, `nav`, `main`, `section`, `footer` | [`index.html`, 29. satır](index.html#L29), [`index.html`, 35. satır](index.html#L35), [`index.html`, 58. satır](index.html#L58), [`index.html`, 59. satır](index.html#L59), [`index.html`, 122. satır](index.html#L122) |
-| HTML | Anlamsal etiketler: `article` | [`about.html`, 94. satır](about.html#L94); proje kartları da `article`: [`js/project-cards.js`, 87. satır](js/project-cards.js#L87) |
+| HTML | Anlamsal etiketler: `article` | [`about.html`, 94. satır](about.html#L94); proje kartları da `article`: [`js/project-cards.js`, 92. satır](js/project-cards.js#L92) |
 | HTML | `meta viewport` | [`index.html`, 5. satır](index.html#L5); [`about.html`, 5. satır](about.html#L5); [`projects.html`, 5. satır](projects.html#L5); [`contact.html`, 5. satır](contact.html#L5) |
 | HTML | Doğrulama nitelikli form (`required`, `type="email"`, `minlength`) | [`contact.html`, 98. satır](contact.html#L98), [`contact.html`, 103. satır](contact.html#L103), [`contact.html`, 122. satır](contact.html#L122) |
-| HTML | Görsellerde anlamlı alt metni | statik görsel [`about.html`, 150. satır](about.html#L150); kart görsellerinin metinleri [`data/projects.json`, 27. satır](data/projects.json#L27), görsele yazılması [`js/project-cards.js`, 99. satır](js/project-cards.js#L99) |
+| HTML | Görsellerde anlamlı alt metni | statik görsel [`about.html`, 150. satır](about.html#L150); kart görsellerinin metinleri [`data/projects.json`, 27. satır](data/projects.json#L27), görsele yazılması [`js/project-cards.js`, 104. satır](js/project-cards.js#L104) |
 | CSS | Tek bir harici stil dosyası | [`css/style.css`](css/style.css); bağlantı [`index.html`, 18. satır](index.html#L18) |
 | CSS | Flexbox | [`css/style.css`, 110. satır](css/style.css#L110) |
 | CSS | CSS Grid | [`css/style.css`, 780. satır](css/style.css#L780), [`css/style.css`, 1751. satır](css/style.css#L1751) |
@@ -51,18 +51,18 @@ Kim olduğumu, neler üzerinde çalıştığımı ve yaptığım projeleri tek b
 | CSS | Geçiş (transition) ve animasyon | [`css/style.css`, 117. satır](css/style.css#L117), [`css/style.css`, 1661. satır](css/style.css#L1661) |
 | CSS | `:hover` ve `:focus` durumları | [`css/style.css`, 533. satır](css/style.css#L533), [`css/style.css`, 1454. satır](css/style.css#L1454), [`css/style.css`, 171. satır](css/style.css#L171) |
 | JS: DOM | Harici `.js` dosyaları, satır içi olay yok | [`index.html`, 21. satır](index.html#L21); HTML'de hiç `onclick` ya da `<script>` bloğu yok |
-| JS: DOM | `addEventListener` ile en az 3 farklı olay | click [`js/main.js`, 59. satır](js/main.js#L59), input [`js/projects.js`, 97. satır](js/projects.js#L97), submit [`js/contact.js`, 174. satır](js/contact.js#L174), change [`js/projects.js`, 110. satır](js/projects.js#L110), keydown [`js/main.js`, 68. satır](js/main.js#L68), scroll [`js/main.js`, 113. satır](js/main.js#L113) |
-| JS: DOM | JSON verisinden `createElement` ile dinamik öğeler | [`js/helpers.js`, 10. satır](js/helpers.js#L10), kart [`js/project-cards.js`, 86. satır](js/project-cards.js#L86), depo satırı [`js/projects.js`, 290. satır](js/projects.js#L290) |
+| JS: DOM | `addEventListener` ile en az 3 farklı olay | click [`js/main.js`, 59. satır](js/main.js#L59), input [`js/projects.js`, 97. satır](js/projects.js#L97), submit [`js/contact.js`, 175. satır](js/contact.js#L175), change [`js/projects.js`, 110. satır](js/projects.js#L110), keydown [`js/main.js`, 68. satır](js/main.js#L68), scroll [`js/main.js`, 113. satır](js/main.js#L113) |
+| JS: DOM | JSON verisinden `createElement` ile dinamik öğeler | [`js/helpers.js`, 10. satır](js/helpers.js#L10), kart [`js/project-cards.js`, 91. satır](js/project-cards.js#L91), depo satırı [`js/projects.js`, 302. satır](js/projects.js#L302) |
 | JS: DOM | Arama ve filtreleme | [`js/projects.js`, 62. satır](js/projects.js#L62), arama [`js/projects.js`, 97. satır](js/projects.js#L97), dil süzgeci [`js/projects.js`, 217. satır](js/projects.js#L217) |
 | JS: DOM | `classList` ile görünüm değiştirme | karanlık mod [`js/theme.js`, 58. satır](js/theme.js#L58), menü [`js/main.js`, 51. satır](js/main.js#L51) |
 | JS: veri | `fetch` + `async/await` (proje içindeki JSON) | [`js/project-cards.js`, 16. satır](js/project-cards.js#L16), [`js/project-cards.js`, 17. satır](js/project-cards.js#L17) |
 | JS: veri | `fetch` + `async/await` (herkese açık API) | [`js/projects.js`, 232. satır](js/projects.js#L232), [`js/projects.js`, 236. satır](js/projects.js#L236) |
 | JS: veri | Yükleniyor ve hata durumları ekranda | [`js/helpers.js`, 42. satır](js/helpers.js#L42); yükleniyor [`js/projects.js`, 171. satır](js/projects.js#L171); hata [`js/projects.js`, 182. satır](js/projects.js#L182) |
-| JS: veri | `localStorage` ile bilgi saklama | tema [`js/theme.js`, 27. satır](js/theme.js#L27), dil [`js/i18n.js`, 329. satır](js/i18n.js#L329), favoriler [`js/project-cards.js`, 57. satır](js/project-cards.js#L57), form taslağı [`js/contact.js`, 107. satır](js/contact.js#L107) |
-| JS: form | Gönderimde JS ile doğrulama (`preventDefault`) | [`js/contact.js`, 175. satır](js/contact.js#L175), kurallar [`js/contact.js`, 45. satır](js/contact.js#L45) |
+| JS: veri | `localStorage` ile bilgi saklama | tema [`js/theme.js`, 27. satır](js/theme.js#L27), dil [`js/i18n.js`, 331. satır](js/i18n.js#L331), favoriler [`js/project-cards.js`, 62. satır](js/project-cards.js#L62), form taslağı [`js/contact.js`, 108. satır](js/contact.js#L108) |
+| JS: form | Gönderimde JS ile doğrulama (`preventDefault`) | [`js/contact.js`, 176. satır](js/contact.js#L176), kurallar [`js/contact.js`, 45. satır](js/contact.js#L45) |
 | JS: form | Hata mesajı ilgili alanın yanında | [`contact.html`, 99. satır](contact.html#L99), [`js/contact.js`, 71. satır](js/contact.js#L71) |
-| JS: form | Başarılı gönderimde geri bildirim | [`contact.html`, 137. satır](contact.html#L137), [`js/contact.js`, 192. satır](js/contact.js#L192) |
-| Güvenlik | Kullanıcı girdisi `textContent` ile yazılır | [`js/contact.js`, 188. satır](js/contact.js#L188); projede `innerHTML` hiç kullanılmadı |
+| JS: form | Başarılı gönderimde geri bildirim | [`contact.html`, 137. satır](contact.html#L137), [`js/contact.js`, 193. satır](js/contact.js#L193) |
+| Güvenlik | Kullanıcı girdisi `textContent` ile yazılır | [`js/contact.js`, 189. satır](js/contact.js#L189); projede `innerHTML` hiç kullanılmadı |
 | Güvenlik | API anahtarı yok | GitHub API anahtarsız kullanılıyor: [`js/projects.js`, 11. satır](js/projects.js#L11) |
 | Güvenlik | Ek: içerik güvenlik politikası (CSP) | [`index.html`, 6. satır](index.html#L6) |
 | Kod yönetimi | Düzenli klasör yapısı | `css/`, `js/`, `img/`, `data/`, `fonts/` |
@@ -116,7 +116,7 @@ Kim olduğumu, neler üzerinde çalıştığımı ve yaptığım projeleri tek b
 
 Ödev yönergesinin istediği gibi belirtiyorum: Bu projede Anthropic'in **Claude** adlı yapay zekâ asistanından yararlandım.
 
-- **Nerede:** Sayfaların HTML iskeleti, `css/style.css` ve `js/` klasöründeki JavaScript kodu Claude ile birlikte yazıldı. Proje açıklamalarının Türkçe ve İngilizce hâlleri, bu README'deki gereksinim tablosu ve ekran görüntüleri de onun yardımıyla hazırlandı.
+- **Nerede:** Sayfaların HTML iskeleti, `css/style.css` ve `js/` klasöründeki JavaScript kodu Claude ile birlikte yazıldı. Proje açıklamalarının Türkçe ve İngilizce hâlleri, bu README'nin metni, gereksinim tablosu, ekran görüntüleri ve commit mesajları da onun yardımıyla hazırlandı; commit'ler de benim onayımla, Claude'un yazdığı küçük betiklerle atıldı.
 - **Nasıl:** Konuyu, sayfa yapısını, özellikleri (TR/EN düğmesi, karanlık mod, GitHub API, iletişim formu) ve yayın yöntemini (GitHub Pages) ben belirledim; Claude kodu bu kararlara göre yazdı ve tarayıcıda test etti. Sitedeki bilgiler (projelerim, hakkımda yazısı, iletişim bilgilerim) kendi önceki portfolyomdan alındı.
 - Kodun nasıl çalıştığı, dosyaların içindeki yorum satırlarında açıklanmıştır.
 
