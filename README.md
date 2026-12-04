@@ -1,7 +1,8 @@
 # Metehan Ulusoy — Kişisel Portfolyo
 
 **Canlı site:** https://metehanulusoy.github.io  
-**GitHub deposu:** https://github.com/metehanulusoy/metehanulusoy.github.io
+**GitHub deposu:** https://github.com/metehanulusoy/metehanulusoy.github.io  
+**Hazırlayan:** Metehan Ulusoy (241401074)
 
 CEN303 Web Mobil Programlama dersinin final projesi. Hiçbir çatı ya da kütüphane kullanılmadan, yalnızca HTML, CSS ve JavaScript ile yazılmış; çok sayfalı, duyarlı (telefon, tablet, masaüstü) ve Türkçe/İngilizce iki dilli bir kişisel portfolyo sitesi.
 
