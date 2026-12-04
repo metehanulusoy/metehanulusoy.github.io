@@ -117,9 +117,19 @@ Kim olduğumu, neler üzerinde çalıştığımı ve yaptığım projeleri tek b
 
 Ödev yönergesinin istediği gibi belirtiyorum: Bu projede Anthropic'in **Claude** adlı yapay zekâ asistanından yararlandım.
 
-- **Nerede:** Sayfaların HTML iskeleti, `css/style.css` ve `js/` klasöründeki JavaScript kodu Claude ile birlikte yazıldı. Proje açıklamalarının Türkçe ve İngilizce hâlleri, bu README'nin metni, gereksinim tablosu, ekran görüntüleri ve commit mesajları da onun yardımıyla hazırlandı; commit'ler de benim onayımla, Claude'un yazdığı küçük betiklerle atıldı.
-- **Nasıl:** Konuyu, sayfa yapısını, özellikleri (TR/EN düğmesi, karanlık mod, GitHub API, iletişim formu) ve yayın yöntemini (GitHub Pages) ben belirledim; Claude kodu bu kararlara göre yazdı ve tarayıcıda test etti. Sitedeki bilgiler (projelerim, hakkımda yazısı, iletişim bilgilerim) kendi önceki portfolyomdan alındı.
-- Kodun nasıl çalıştığı, dosyaların içindeki yorum satırlarında açıklanmıştır.
+**Benim yaptıklarım ve kararlarım**
+
+- Sitenin konusunu (kişisel portfolyo) ve içeriğini ben belirledim. Projelerim, hakkımda yazısı, zaman çizelgesi ve iletişim bilgilerim kendi önceki portfolyomdan alındı; proje görselleri kendi projelerimin ekran görüntüleridir.
+- Sitenin Türkçe/İngilizce iki dilli olmasına, README'nin Türkçe yazılmasına ve sitenin GitHub Pages'te kendi kök adresimde yayınlanmasına ben karar verdim.
+- Göstermek istemediğim bir projeyi listeden çıkarttım.
+- Sitenin ödev yönergesine göre kontrol edilmesini istedim; hoca yönergeyi yeniden paylaşınca sitenin baştan denetlenmesini ve bulunan sorunların düzeltilmesini istedim.
+- Her değişikliği commit'lenmeden ve yayına alınmadan önce onayladım.
+
+**Claude'un yaptıkları**
+
+- Sayfaların HTML'ini, `css/style.css` dosyasını ve `js/` klasöründeki JavaScript kodunu benim kararlarıma göre yazdı, tarayıcıda test etti ve hataları düzeltti.
+- Proje açıklamalarının Türkçe ve İngilizce hâllerini, bu README'nin metnini, gereksinim tablosunu, ekran görüntülerini ve commit mesajlarını hazırladı. Commit'ler benim onayımla, Claude'un yazdığı küçük betiklerle atıldı.
+- Kodun nasıl çalıştığı, dosyalardaki yorum satırlarında açıklanmıştır.
 
 ## Kaynaklar ve lisanslar
 
