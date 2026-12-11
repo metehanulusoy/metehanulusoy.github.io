@@ -248,30 +248,18 @@ textarea {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  font-weight: 700;
-  letter-spacing: -0.01em;
   text-decoration: none;
 }
 
-/* On narrow phones there is no room for the mark, the name and three
-   buttons in one row, so the small mark appears from 30rem up. The large
-   one is still on the home page. */
+/* The mark is the whole brand: the link's aria-label carries the name for
+   screen readers. inline-block lets the hover transform apply. */
 .brand-mark {
-  display: none;
+  display: inline-block;
   font-family: var(--font-orkhon);
-  font-size: 1.1rem;
+  font-size: 1.35rem;
   line-height: 1;
   color: var(--accent-text);
   transition: transform var(--t-move) var(--ease-press);
-}
-
-@media (min-width: 30rem) {
-  .brand-mark {
-    display: inline;
-  }
 }
 
 .brand:hover .brand-mark {
@@ -693,31 +681,6 @@ textarea {
   gap: 0.75rem;
   margin-top: var(--space-xs);
 }
-
-/* The wordmark again, large. Orkhon is written right to left, and each letter
-   is its own inline-block so it can rise in one after the other. */
-.hero-mark {
-  direction: rtl;
-  font-family: var(--font-orkhon);
-  font-size: clamp(3rem, 1.5rem + 8vw, 8.5rem);
-  line-height: 1;
-  color: var(--accent);
-  white-space: nowrap;
-  user-select: none;
-}
-
-.hero-mark span {
-  display: inline-block;
-  animation: glyph-in var(--t-reveal) var(--ease-reveal) both;
-}
-
-.hero-mark span:nth-child(1) { animation-delay: 300ms; }
-.hero-mark span:nth-child(2) { animation-delay: 380ms; }
-.hero-mark span:nth-child(3) { animation-delay: 460ms; }
-.hero-mark span:nth-child(4) { animation-delay: 540ms; }
-.hero-mark span:nth-child(5) { animation-delay: 620ms; }
-.hero-mark span:nth-child(6) { animation-delay: 700ms; }
-.hero-mark span:nth-child(7) { animation-delay: 780ms; }
 
 /* ---------- Home: what I do ---------- */
 
@@ -1680,16 +1643,6 @@ html:not(.js) .contact-form {
   }
 }
 
-@keyframes glyph-in {
-  from {
-    opacity: 0;
-    transform: translateY(0.35em) rotate(-6deg);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
 
 @keyframes pop {
   0% { transform: scale(0.6); }
@@ -1732,15 +1685,6 @@ html:not(.js) .contact-form {
 /* ---------- Desktop (64rem = 1024px and up) ---------- */
 
 @media (min-width: 64rem) {
-  .hero {
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-    align-items: end;
-  }
-
-  .hero-mark {
-    justify-self: end;
-  }
-
   .focus-list {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
